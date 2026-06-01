@@ -35,10 +35,12 @@ Input Options
 
 Input file format (input.txt):
 
+```
 <number_of_processes>
 <arrival_time> <burst_time> <priority>
 <arrival_time> <burst_time> <priority>
 ...
+```
 
 Example:
 ```
